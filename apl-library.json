@@ -1,20 +1,20 @@
 {
-  "name": "craic_msa",
-  "package": "craic-msa",
-  "version": "1.0.0",
-  "title": "مكتبة craic_msa — مكتبة craic للغة APL للغة APL",
-  "description": "مكتبة craic للغة APL. كلمات عربية للغة APL تلف حزمة craic.",
-  "entry": "craic_msa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "craic-msa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "craic_msa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-craic_msa"
+ "name": "craic_msa",
+ "package": "craic-msa",
+ "version": "1.0.0",
+ "title": "مكتبة craic_msa للغة APL",
+ "description": "مكتبة craic للغة APL. كلمات عربية للغة APL تلف حزمة craic.",
+ "entry": "craic_msa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "craic-msa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "craic_msa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-craic_msa"
 }
