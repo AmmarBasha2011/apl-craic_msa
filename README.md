@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة craic_msa للغة APL
 
 مكتبة craic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `craic`.
